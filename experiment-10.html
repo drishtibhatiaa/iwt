@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chitkara Student Portal</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fff0f3;
+            color: #333;
+            margin: 0;
+        }
+
+        header {
+            background-color: #800020;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        nav {
+            background-color: #590019;
+            text-align: center;
+            padding: 15px;
+        }
+
+        nav a {
+            color: white;
+            margin: 12px;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        section {
+            background-color: white;
+            margin: 20px;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        h2 {
+            color: maroon;
+        }
+
+        img {
+            width: 100%;
+            max-width: 900px;
+            height: auto;
+            border-radius: 8px;
+        }
+
+        figure {
+            text-align: center;
+            margin: 15px 0;
+        }
+
+        figcaption {
+            padding: 10px;
+            color: #555;
+        }
+
+        input, textarea, select {
+            width: 90%;
+            padding: 10px;
+            margin: 8px 0;
+            border: 1px solid gray;
+            border-radius: 4px;
+        }
+
+        button {
+            background-color: maroon;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #590019;
+        }
+
+        a:focus, input:focus, textarea:focus,
+        select:focus, button:focus {
+            outline: 3px solid #b45309;
+            outline-offset: 3px;
+        }
+
+        .skip-link {
+            display: inline-block;
+            color: maroon;
+            padding: 10px;
+        }
+
+        footer {
+            background-color: #800020;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <a href="#main-content" class="skip-link">
+        Skip to Main Content
+    </a>
+
+    <header>
+        <h1>Chitkara University</h1>
+        <p>Student Information and Support Portal</p>
+    </header>
+
+    <nav aria-label="Main Navigation">
+        <a href="#home">Home</a>
+        <a href="#academics">Academics</a>
+        <a href="#resources">Resources</a>
+        <a href="#feedback">Feedback</a>
+    </nav>
+
+    <main id="main-content" tabindex="-1">
+
+        <section id="home">
+            <h2>Welcome to Chitkara University</h2>
+
+            <figure>
+                <img src="https://www.chitkara.edu.in/blogs/wp-content/uploads/2022/03/CUB4-Top-10-reasons-why-Chitkara-University-is-the-best-University-in-North-India.jpg"
+                     alt="Architectural view of Chitkara University campus">
+
+                <figcaption>
+                    Chitkara University, Punjab
+                </figcaption>
+            </figure>
+
+            <p>Explore academic information, learning
+            resources and student support services.</p>
+        </section>
+
+        <section id="academics">
+            <h2>Academic Information</h2>
+
+            <p><b>Course:</b> B.E. CSE Core</p>
+            <p><b>Semester:</b> First Semester</p>
+
+            <h3>Subjects</h3>
+            <ul>
+                <li>Structured Programming Concepts</li>
+                <li>Introduction to Web Technologies</li>
+                <li>Foundations of Computer Systems</li>
+                <li>Linear Algebra and Calculus</li>
+            </ul>
+        </section>
+
+        <section id="resources">
+            <h2>Student Resources</h2>
+
+            <ul>
+                <li>
+                    <a href="https://www.chitkara.edu.in/">
+                        Official University Website
+                    </a>
+                </li>
+
+                <li>
+                    <a href="https://www.w3schools.com/">
+                        Web Development Learning Resources
+                    </a>
+                </li>
+
+                <li>
+                    <a href="https://mindcache-website-iota.vercel.app/">
+                        Mindcache E-Library
+                    </a>
+                </li>
+            </ul>
+        </section>
+
+        <section id="feedback">
+            <h2>Student Feedback</h2>
+            <p>Please fill in all the fields.</p>
+
+            <form onsubmit="document.getElementById('status').textContent='Thank you for your feedback!'; return false;"
+                  onreset="document.getElementById('status').textContent='';">
+
+                <label for="name">Full Name:</label><br>
+                <input type="text" id="name" required>
+                <br>
+
+                <label for="email">Email Address:</label><br>
+                <input type="email" id="email" required>
+                <br>
+
+                <label for="category">Feedback Category:</label><br>
+                <select id="category" required>
+                    <option value="">Select Category</option>
+                    <option>Academics</option>
+                    <option>Campus Facilities</option>
+                    <option>Student Support</option>
+                    <option>Other</option>
+                </select>
+                <br>
+
+                <label for="message">Your Feedback:</label><br>
+                <textarea id="message" rows="4" required></textarea>
+                <br><br>
+
+                <button type="submit">Submit Feedback</button>
+                <button type="reset">Clear Form</button>
+
+            </form>
+
+            <p id="status" role="status"></p>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Created by Drishti Bhatia</p>
+        <p>B.E. CSE Core | Student Practical</p>
+    </footer>
+
+</body>
+</html>
