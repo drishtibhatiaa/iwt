@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Flower Gallery</title>
+
+    <style>
+        body {
+            background-color: lightyellow;
+            font-family: Arial;
+            text-align: center;
+        }
+
+        h1 {
+            animation: colourchange 3s infinite alternate;
+        }
+
+       
+        @keyframes colourchange {
+            from {
+                color: green;
+            }
+            to {
+                color: purple;
+            }
+        }
+
+        
+        .card {
+            background-color: white;
+            width: 280px;
+            margin: 20px auto;
+            padding: 20px;
+            border: 1px solid gray;
+            transition: transform 0.5s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        /* Image Transform */
+        img {
+            width: 250px;
+            transition: transform 0.5s;
+        }
+
+        img:hover {
+            transform: scale(1.1);
+        }
+
+        /* Button Transition */
+        button {
+            background-color: green;
+            color: white;
+            padding: 10px;
+            border: none;
+            transition: background-color 0.5s;
+        }
+
+        button:hover {
+            background-color: purple;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Flower Gallery</h1>
+
+    <p>Explore the beauty of nature and flowers.</p>
+
+    <button onclick="location.href='#gallery'">
+        View Gallery
+    </button>
+
+    <div class="card" id="gallery">
+
+        <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946"
+             alt="Beautiful Flowers">
+
+        <h2>Spring Flowers</h2>
+
+        <p>Flowers add colour and beauty to nature.</p>
+
+    </div>
+
+</body>
+</html>
