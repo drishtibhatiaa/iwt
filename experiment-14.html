@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Menu</title>
+
+    <style>
+        body {
+            background-color: lightgray;
+            font-family: Arial;
+        }
+
+        h1 {
+            color: darkred;
+            text-align: center;
+        }
+
+        .menu {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: stretch;
+            gap: 20px;
+        }
+
+        .category {
+            background-color: white;
+            border: 1px solid black;
+            padding: 20px;
+            flex: 1 1 200px;
+            max-width: 300px;
+        }
+
+        h2 {
+            color: darkred;
+        }
+
+        .item {
+            display: flex;
+            justify-content: space-between;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>College Canteen Menu</h1>
+    <hr>
+
+    <div class="menu">
+
+        <div class="category">
+            <h2>Snacks</h2>
+
+            <p class="item">
+                <span>Samosa</span>
+                <span>₹20</span>
+            </p>
+
+            <p class="item">
+                <span>Burger</span>
+                <span>₹60</span>
+            </p>
+
+            <p class="item">
+                <span>Sandwich</span>
+                <span>₹50</span>
+            </p>
+        </div>
+
+        <div class="category">
+            <h2>Main Course</h2>
+
+            <p class="item">
+                <span>Rajma Rice</span>
+                <span>₹80</span>
+            </p>
+
+            <p class="item">
+                <span>Pizza</span>
+                <span>₹120</span>
+            </p>
+
+            <p class="item">
+                <span>Pasta</span>
+                <span>₹100</span>
+            </p>
+        </div>
+
+        <div class="category">
+            <h2>Drinks</h2>
+
+            <p class="item">
+                <span>Tea</span>
+                <span>₹15</span>
+            </p>
+
+            <p class="item">
+                <span>Cold Coffee</span>
+                <span>₹70</span>
+            </p>
+
+            <p class="item">
+                <span>Lemon Soda</span>
+                <span>₹40</span>
+            </p>
+        </div>
+
+    </div>
+
+</body>
+</html>
