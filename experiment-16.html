@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Travel Page</title>
+
+    <style>
+        body {
+            background-color: lightyellow;
+            font-family: Arial;
+            margin: 20px;
+        }
+
+        h1 {
+            color: brown;
+        }
+
+        a:hover {
+            color: red;
+        }
+
+        li:first-child {
+            color: green;
+        }
+
+        input:focus {
+            background-color: lightblue;
+        }
+
+        h2::before {
+            content: "★ ";
+        }
+
+        h2::after {
+            content: " ★";
+        }
+
+        p::first-letter {
+            font-size: 25px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>My Travel Page</h1>
+
+    <p>I enjoy travelling and exploring new places.</p>
+
+    <h2>Favourite Destinations</h2>
+
+    <ul>
+        <li>Manali</li>
+        <li>Goa</li>
+        <li>Jaipur</li>
+        <li>Shimla</li>
+    </ul>
+
+    <a href="https://www.incredibleindia.gov.in/">
+        Explore India
+    </a>
+
+    <h2>Travel Preference</h2>
+
+    <label for="place">Favourite Place:</label>
+    <input type="text" id="place">
+
+</body>
+</html>
